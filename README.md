@@ -1,37 +1,44 @@
-# Diaspora Film Festival
+# Diaspora Film Festival — Website Concept
 
-A modern film festival website concept built with **HTML, CSS, and JavaScript**.
-Designed to highlight festival information with a clean UI, responsive layouts, and smooth navigation.
+A film festival website concept built with **HTML, CSS, and JavaScript**.
 
-👉 **[View Live Site](https://kyla-zeit.github.io/diaspora-film-festival)**
+> **Portfolio concept:** This is an independent front-end concept, not the official Diaspora Film Festival website, and it is not affiliated with or endorsed by the festival. The film submission form is a demonstration and does not send or store entries. Ticket links go to the festival's official website.
 
----
+**[View the live demo](https://kyla-zeit.github.io/diaspora-film-festival/)**
 
-## 🚀 Features
-- Fully responsive across desktop, tablet, and mobile  
-- Smooth navigation and transitions  
-- Clear, modern layout emphasizing content and imagery  
-- Organized project structure (HTML, CSS, JS separated)  
-- Ready-to-deploy with GitHub Pages  
+## What is included
 
----
+- A single-page site with a hero slider, about, featured films, schedule, film submission, volunteer, and contact sections
+- Responsive layout for desktop, tablet, and mobile
+- Smooth in-page navigation, a mobile menu, and reveal-on-scroll animations
+- Embedded YouTube trailers and externally hosted hero imagery
 
-## 📂 Project Structure
-diaspora-film-festival/  
-│── assets/        # Images, icons, media files  
-│── index.html     # Main page  
-│── styles.css     # Stylesheet  
-│── script.js      # JavaScript functionality  
+## Project structure
 
----
+```text
+diaspora-film-festival/
+├── img/          # logo variants and logo backgrounds
+├── index.html    # the single page
+├── styles.css    # stylesheet
+└── script.js     # slider, menu, and animation behaviour
+```
 
-## 🛠️ Tech Stack
-- **HTML5** – Structure  
-- **CSS3** – Styling and layout  
-- **JavaScript (ES6)** – Interactivity  
+## Run locally
 
----
+No build step or dependencies are required. Serve the folder with any static file server, for example:
 
-## 🌐 Deployment
-Deployed using **GitHub Pages**.  
-Access it here → https://kyla-zeit.github.io/diaspora-film-festival/
+```bash
+python3 -m http.server 8000
+```
+
+Then open `http://localhost:8000/`.
+
+## Deployment
+
+The live demo is deployed with GitHub Pages from the `main` branch:
+
+https://kyla-zeit.github.io/diaspora-film-festival/
+
+## Licence
+
+No licence is granted for reuse of this code or content. The festival's name, logo, and content belong to their respective owners.
